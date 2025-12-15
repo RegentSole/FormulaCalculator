@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 229600c6bfda84dc18a79ce3f37aa705, type: 3}
+  m_Name: FormulaData
+  m_EditorClassIdentifier: 
+  formula1: "F = G \xD7 (m<sub>1</sub> \xD7 m<sub>2</sub>) / r<sup>2</sup>"
+  formula2: "E<sub>p</sub> = m \xD7 g \xD7 h"
+  formula3: "p = m \xD7 v"
+  formula4: "A = F \xD7 s \xD7 cos(\u03B1)"
+  formula5: "F<sub>\u0410\u0440\u0445</sub> = \u03C1 \xD7 g \xD7 V"
